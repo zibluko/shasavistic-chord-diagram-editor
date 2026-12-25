@@ -494,7 +494,7 @@ function scene.draw()
             chord = edit:getChord()
             alpha = 1
         end
-        if chord then
+        if chord == nil then
             chord = edit:getChord()
             alpha = 4.2
         end
